@@ -5,20 +5,20 @@ Methods of Procedures (MOPs) for enterprise infrastructure operations — step-b
 ## Procedures
 
 ### Kubernetes / Platform
-- [ArgoCD MOP](argocdMOP.md)
-- [Kubernetes Disaster Recovery MOP](disaster-recovery-mop-k8s.md)
-- [Velero Backup MOP](velero-mop.md)
-- [Automated etcd Backup MOP](mop-automated-etcd-backup.md)
-- [etcd Snapshot Backup and Restore MOP](mop-etcd-snapshot-backup-restore.md)
+- [ArgoCD MOP](kubernetes/argocdMOP.md)
+- [Kubernetes Disaster Recovery MOP](kubernetes/disaster-recovery-mop-k8s.md)
+- [Velero Backup MOP](kubernetes/velero-mop.md)
+- [Automated etcd Backup MOP](kubernetes/mop-automated-etcd-backup.md)
+- [etcd Snapshot Backup and Restore MOP](kubernetes/mop-etcd-snapshot-backup-restore.md)
 
 ### Linux / RHEL
-- [Leapp Upgrade MOP](leapp.md)
-- [LVM & XFS on RHEL](lvm&xfs-rhel.md)
-- [RHEL Kickstart](rhel-kickstart.md)
+- [Leapp Upgrade MOP](linux/leapp.md)
+- [LVM & XFS on RHEL](linux/lvm&xfs-rhel.md)
+- [RHEL Kickstart](linux/rhel-kickstart.md)
 
 ### Virtualization / Hardware
-- [ESXi execInstalledOnly with TPM and Secure Boot](mop-esxi-execinstalledonly-tpm-secureboot.md)
-- [iLO Remote Console Computer Lock](mop-ilo-remote-console-computer-lock.md)
+- [ESXi execInstalledOnly with TPM and Secure Boot](virtualization/mop-esxi-execinstalledonly-tpm-secureboot.md)
+- [iLO Remote Console Computer Lock](virtualization/mop-ilo-remote-console-computer-lock.md)
 
 ### Middleware
-- [Mule Standalone](mule-standalone.md)
+- [Mule Standalone](middleware/mule-standalone.md)
